@@ -1,0 +1,6 @@
+/* ===== Phase 6 additions: append to the end of styles/styles.css ===== */
+
+/* Reservation form message */
+.form-message {
+  font-weight: bold;
+}
