@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Special Events | The Gatsby House</title>
+  <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+  <header>
+    <h1>The Gatsby House</h1>
+    <p>Bed & Breakfast · West Egg</p>
+  </header>
+
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="rooms.html">Rooms</a></li>
+      <li><a href="special_events.html" aria-current="page">Events</a></li>
+      <li><a href="reservations.html">Reservations</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h2>Weekends at the House</h2>
+    <p class="intro">The parties have quieted, but a weekend at The Gatsby House still has a little of the old spirit. Choose a package, or build your own evening around the porch, the lawn, and the water.</p>
+    <img src="images/mansion_exterior.jpg" alt="The Gatsby House mansion with formal gardens and fountain, where weekend guests gather on arrival" class="room-image">
+
+    <section class="countdown" aria-labelledby="countdown-heading">
+      <h2 id="countdown-heading">Coming Soon</h2>
+      <h3>Summer Solstice Garden Party</h3>
+      <p>The longest day of the year ends with lanterns on the lawn, a jazz trio on the porch, and champagne as the gold light fades over the water.</p>
+      <p class="event-when">Saturday, June 19, 2027 at 8:00 PM</p>
+      <div id="countdown-timer" class="countdown-timer" role="timer" aria-label="Time remaining until the Summer Solstice Garden Party">
+        <div class="countdown-unit"><span class="num" id="cd-days">0</span><span class="label">Days</span></div>
+        <div class="countdown-unit"><span class="num" id="cd-hours">00</span><span class="label">Hours</span></div>
+        <div class="countdown-unit"><span class="num" id="cd-minutes">00</span><span class="label">Minutes</span></div>
+        <div class="countdown-unit"><span class="num" id="cd-seconds">00</span><span class="label">Seconds</span></div>
+      </div>
+      <p id="cd-message" class="countdown-message" aria-live="polite"></p>
+    </section>
+
+    <section class="features">
+      <h2>A Weekend, Hour by Hour</h2>
+      <ul>
+        <li><strong>Friday, 6:00 PM:</strong> Welcome drinks on the dockside porch as the gold light comes on</li>
+        <li><strong>Saturday, 8:00 AM:</strong> Breakfast in the morning room, served like a late invitation</li>
+        <li><strong>Saturday, 2:00 PM:</strong> A guided afternoon in the city, or a quiet hour on the lawn</li>
+        <li><strong>Saturday, 8:00 PM:</strong> Jazz records and conversation by the fireplace</li>
+        <li><strong>Sunday, 10:00 AM:</strong> A slow farewell brunch before checkout</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Weekend Packages</h2>
+      <div class="rooms">
+        <article class="room">
+          <h3>The Gold Light Weekend</h3>
+          <p>Two nights in your choice of room, breakfast both mornings, and welcome drinks on the porch.</p>
+          <p class="rate">From $490 / weekend</p>
+        </article>
+        <article class="room">
+          <h3>The Evening Party</h3>
+          <p>Our Saturday jazz night with a candlelit dinner for two in the morning room.</p>
+          <p class="rate">$120 / couple</p>
+        </article>
+        <article class="room">
+          <h3>A City Afternoon</h3>
+          <p>A planned afternoon of galleries, shops, and a late lunch, with a car arranged by the house.</p>
+          <p class="rate">$85 / person</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Private Gatherings</h2>
+      <p>The house is small enough for a quiet anniversary or a birthday. Our grand sitting room, with its chandelier and fireplace, is a lovely setting for a toast.</p>
+      <img src="images/gatsby_interior.jpg" alt="Art Deco sitting room with a chandelier and fireplace, available for small private gatherings" class="room-image">
+      <p class="more"><a href="contact.html">Ask about a gathering</a></p>
+    </section>
+  </main>
+
+  <footer>
+    Copyright &copy; 2026<br>
+    <a href="mailto:shuffman@actx.edu">Shaylei Huffman</a>
+  </footer>
+  <script src="scripts/countdown.js"></script>
+</body>
+</html>

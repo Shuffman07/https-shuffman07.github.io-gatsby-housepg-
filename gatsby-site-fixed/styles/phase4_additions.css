@@ -1,0 +1,137 @@
+/* ===== Phase 4 additions: append to the end of styles/styles.css ===== */
+
+/* Forms */
+form fieldset {
+  margin: 0 0 1.25rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid #b8a15a;
+}
+
+form legend {
+  padding: 0 0.5rem;
+  font-weight: bold;
+}
+
+form label {
+  display: inline-block;
+  margin-right: 0.5rem;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form input[type="date"],
+form select,
+form textarea {
+  max-width: 100%;
+  padding: 0.4rem;
+  font: inherit;
+}
+
+form button {
+  padding: 0.5rem 1.25rem;
+  font: inherit;
+  cursor: pointer;
+}
+
+/* Rates table */
+table.rates {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+}
+
+table.rates caption {
+  margin-bottom: 0.5rem;
+  font-style: italic;
+  text-align: left;
+}
+
+table.rates th,
+table.rates td {
+  padding: 0.6rem;
+  border: 1px solid #b8a15a;
+  text-align: left;
+}
+
+table.rates thead th {
+  background: #1f3d2f;
+  color: #f5ecd0;
+}
+
+table.rates tbody tr:nth-child(even) {
+  background: rgba(184, 161, 90, 0.15);
+}
+
+/* Contact page */
+.contact img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 1rem;
+}
+
+.contact address {
+  font-style: normal;
+  line-height: 1.6;
+}
+
+/* Responsive: tablets and phones */
+@media (max-width: 768px) {
+  body {
+    font-size: 1rem;
+  }
+
+  nav ul {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  nav a {
+    display: block;
+    padding: 0.85rem 1rem;
+  }
+
+  main {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .rooms {
+    display: block;
+  }
+
+  form label {
+    display: block;
+    margin-bottom: 0.25rem;
+  }
+
+  form input[type="text"],
+  form input[type="email"],
+  form input[type="tel"],
+  form input[type="date"],
+  form select,
+  form textarea {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  form input[type="radio"] + label,
+  form input[type="checkbox"] + label {
+    display: inline;
+  }
+
+  table.rates th,
+  table.rates td {
+    padding: 0.4rem;
+    font-size: 0.9rem;
+  }
+}

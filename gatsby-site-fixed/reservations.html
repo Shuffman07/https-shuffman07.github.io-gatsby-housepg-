@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Reserve a room at The Gatsby House Bed & Breakfast in West Egg. Choose your dates, room, and extras, and see our nightly rates.">
+  <title>Reservations | The Gatsby House Bed & Breakfast</title>
+  <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+  <header>
+    <h1>The Gatsby House</h1>
+    <p>Bed & Breakfast · West Egg</p>
+  </header>
+
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="rooms.html">Rooms</a></li>
+      <li><a href="special_events.html">Events</a></li>
+      <li><a href="reservations.html" aria-current="page">Reservations</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <h2>Reserve Your Room</h2>
+    <p class="intro">Tell us when you would like to arrive and which room suits you. We will confirm your stay by email.</p>
+
+    <section>
+      <h2>Nightly Rates</h2>
+      <table class="rates">
+        <caption>Nightly room rates (breakfast included)</caption>
+        <thead>
+          <tr>
+            <th scope="col">Room</th>
+            <th scope="col">Beds</th>
+            <th scope="col">Weekday</th>
+            <th scope="col">Weekend</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Daisy Suite</th>
+            <td>Queen</td>
+            <td>$165</td>
+            <td>$195</td>
+          </tr>
+          <tr>
+            <th scope="row">Gold Room</th>
+            <td>King, sitting corner</td>
+            <td>$210</td>
+            <td>$250</td>
+          </tr>
+          <tr>
+            <th scope="row">West Egg Room</th>
+            <td>Two doubles</td>
+            <td>$140</td>
+            <td>$170</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Reservation Form</h2>
+      <form id="reservation-form" method="post">
+        <fieldset>
+          <legend>Your Information</legend>
+          <p>
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" required>
+          </p>
+          <p>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+          </p>
+          <p>
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone">
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your Stay</legend>
+          <p>
+            <label for="checkin">Check-in date</label>
+            <input type="date" id="checkin" name="checkin" required>
+          </p>
+          <p>
+            <label for="checkout">Check-out date</label>
+            <input type="date" id="checkout" name="checkout" required>
+          </p>
+          <p>
+            <label for="guests">Number of guests</label>
+            <select id="guests" name="guests">
+              <option value="1">1</option>
+              <option value="2" selected>2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+            </select>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Choose a Room</legend>
+          <p>
+            <input type="radio" id="room-daisy" name="room" value="daisy" checked>
+            <label for="room-daisy">Daisy Suite</label>
+          </p>
+          <p>
+            <input type="radio" id="room-gold" name="room" value="gold">
+            <label for="room-gold">Gold Room</label>
+          </p>
+          <p>
+            <input type="radio" id="room-westegg" name="room" value="westegg">
+            <label for="room-westegg">West Egg Room</label>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Extras</legend>
+          <p>
+            <input type="checkbox" id="svc-champagne" name="services" value="champagne">
+            <label for="svc-champagne">Champagne on arrival</label>
+          </p>
+          <p>
+            <input type="checkbox" id="svc-dock" name="services" value="dock-dinner">
+            <label for="svc-dock">Dockside porch dinner</label>
+          </p>
+          <p>
+            <input type="checkbox" id="svc-city" name="services" value="city-planning">
+            <label for="svc-city">City afternoon planning</label>
+          </p>
+          <p>
+            <input type="checkbox" id="svc-late" name="services" value="late-checkout">
+            <label for="svc-late">Late checkout</label>
+          </p>
+        </fieldset>
+
+        <p>
+          <label for="requests">Special requests</label>
+          <textarea id="requests" name="requests" rows="4" cols="40"></textarea>
+        </p>
+
+        <p>
+          <button type="submit">Reserve</button>
+          <button type="reset">Clear</button>
+        </p>
+      </form>
+      <p id="form-message" class="form-message" role="status"></p>
+    </section>
+  </main>
+
+  <footer>
+    Copyright &copy; 2026<br>
+    <a href="mailto:shuffman@actx.edu">Shaylei Huffman</a>
+  </footer>
+  <script src="scripts/reservations.js"></script>
+</body>
+</html>
