@@ -1,0 +1,16 @@
+
+/* Phase 3: navigation feedback (add to the end of styles/styles.css) */
+nav a:hover,
+nav a:focus {
+  color: #b8963e;
+  text-decoration: underline;
+}
+
+nav a:active {
+  color: #1f5f4a;
+}
+
+nav a:focus-visible {
+  outline: 2px solid #b8963e;
+  outline-offset: 3px;
+}
