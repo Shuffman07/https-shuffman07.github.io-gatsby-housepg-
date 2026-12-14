@@ -5,7 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Contact The Gatsby House Bed & Breakfast in West Egg. Find our address, phone number, and email.">
   <title>Contact | The Gatsby House Bed & Breakfast</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="styles/mapstyles.css">
   <link rel="stylesheet" href="styles/styles.css">
+  <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script defer src="scripts/mapapi.js"></script>
 </head>
 <body>
   <header>
@@ -27,7 +31,7 @@
   <main>
     <h2>Contact Us</h2>
 
-    <section class="contact">
+    <div class="contact">
       <img src="images/mansion_exterior.jpg" alt="Front of The Gatsby House, a cream-colored mansion with a gray slate roof, gravel path, and fountain">
 
       <address>
@@ -39,6 +43,13 @@
       </address>
 
       <p>Front desk hours are 8:00 AM to 8:00 PM daily. Ready to book? Visit our <a href="reservations.html">reservations page</a>.</p>
+    </div>
+
+    <section aria-labelledby="map-heading">
+      <h2 id="map-heading">Find Us</h2>
+      <p>Coordinates: 30°03'02.4"N 83°54'20.0"W</p>
+      <p>Visit our bed and breakfast in north Florida.</p>
+      <div id="map"></div>
     </section>
   </main>
 
